@@ -1,0 +1,2 @@
+Home \n
+Getting Started
